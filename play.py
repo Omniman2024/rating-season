@@ -32,7 +32,6 @@ if df is not None:
     page = st.sidebar.radio("Go to", ["Line Chart (Trends)", "Histogram (Distributions)", "Boxplot (Variability)", "Raw Data"])
     
     st.sidebar.markdown("---") 
-
     st.sidebar.header("Filter Options")
     
     season_counts = df.groupby('title')['season'].nunique()
