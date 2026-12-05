@@ -7,8 +7,6 @@ This project performs an exploratory data analysis (EDA) on IMDB's top TV series
 
 ##  Dataset
 
-**File:** `imdb_top_250_series_episode_ratings(1).csv`
-
 This dataset is available in kaggle - https://www.kaggle.com/datasets/wittmannf/episode-ratings-from-imdb-top-250-tv-series
 
 ---
@@ -25,8 +23,17 @@ This dataset is available in kaggle - https://www.kaggle.com/datasets/wittmannf/
 
 - **Visualizations:**
   - **Line plots:** Season vs. Average Rating for individual shows.
+    ![Grouped Lineplots](output/seasons_trend.png)
+
+*Fig-1 : General Trend.*
   - **Grouped line plots:** Shows with similar season counts plotted together.
+    ![Boxplot](output/seasons_boxplot.png)
+
+*Fig-2 : Boxplot showing variation.*
   - **Boxplots:** Distribution of ratings by `Episode_Group` (based on number of episodes).
+  ![Seasons Num](output/seasons_num.png)
+
+*Fig-3 : Distribution of number of seasons.*
   - **Histograms:** Number of seasons distribution across shows.
   - **Correlation analysis:** Between season number and rating.
 
